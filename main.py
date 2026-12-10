@@ -1,4 +1,4 @@
-# [ISEF 2027]
+# [ISEF 2027] 
 # Follow the instructions on the written report.
 # On the right, press download (the down arrow icon).
 # After having Python 3.15 installed, open the "Files" app and double click the "main.py" download.
